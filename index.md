@@ -2,36 +2,27 @@
 layout: home
 ---
 
-# Floating Point Math
+# Matematika Titik Mengambang
 
-Your language isn't broken, it's doing floating point math. Computers can only
-natively store integers, so they need some way of representing decimal numbers.
-This representation is not perfectly accurate. This is why, more often than not,
+Bahasa pemrograman Anda tidak rusak, melainkan melakukan perhitungan floating point. Komputer hanya dapat menyimpan bilangan bulat secara bawaan, jadi mereka membutuhkan cara untuk merepresentasikan bilangan desimal.
+Representasi ini tidak sepenuhnya akurat,
 `0.1 + 0.2 != 0.3`.
 
-## Why does this happen?
+## Mengapa ini terjadi?
 
-It's actually rather interesting. When you have a base-10 system (like ours), it
-can only express fractions that use a prime factor of the base. The prime
-factors of 10 are 2 and 5. So 1/2, 1/4, 1/5, 1/8, and 1/10 can all be expressed
-cleanly because the denominators all use prime factors of 10. In contrast, 1/3,
-1/6, 1/7 and 1/9 are all repeating decimals because their denominators use a
-prime factor of 3 or 7.
+Sebenarnya ini cukup menarik. Ketika Anda memiliki sistem base-10 (seperti sistem kita), sistem tersebut hanya dapat menyatakan pecahan yang menggunakan faktor prima dari basisnya. Faktor prima dari 10 adalah 2 dan 5. Jadi 1/2, 1/4, 1/5, 1/8 dan 1/10 semuanya dapat dinyatakan dengan jelas karena penyebutnya menggunakan faktor prima 10. Sebaliknya, 1/3, 1/6, 1/7, dan 1/9 semuanya merupakan desimal berulang karena penyebutnya menggunakan faktor prima.
 
-In binary (or base-2), the only prime factor is 2, so you can only cleanly
-express fractions whose denominator has only 2 as a prime factor. In binary,
-1/2, 1/4, 1/8 would all be expressed cleanly as decimals, while 1/5 or 1/10
-would be repeating decimals. So 0.1 and 0.2 (1/10 and 1/5), while clean decimals
-in a base-10 system, are repeating decimals in the base-2 system the computer
-uses. When you perform math on these repeating decimals, you end up with
-leftovers which carry over when you convert the computer's base-2 (binary)
-number into a more human-readable base-10 representation.
+Dalam biner (or base-2), Satu-satunya faktor prima adalah 2, jadi Anda hanya dapat menyatakan pecahan yang penyebutnya hanya memiliki 2 sebagai faktor prima. Dalam biner, 1/2, 1/4, 1/8 semuanya akan dinyatakan dengan jelas sebagai desimal, sedangkan 1/5 atau  So 0.1 and 0.2 (1/10 and 1/5), sementara desimal bersih
+dalam sebuah sistem base-10, adalah desimal berulang dalam sistem base-2 komputer
+menggunakan. Saat Anda melakukan perhitungan matematika pada desimal berulang ini, Anda akan mendapatkan
+sisa yang terbawa saat Anda mengkonversi nilai komputer base-2 (biner)
+mengubah angka menjadi format yang lebih mudah dibaca manusia base-10 perwakilan.
 
-Below are some examples of sending `.1 + .2` to standard output in a variety of
-languages.
+Berikut beberapa contoh pengiriman `.1 + .2` ke output standar dalam berbagai
+bahasa.
 
-Read more:  
-- [Wikipedia](http://en.wikipedia.org/wiki/Floating_point)
+Baca selengkapnya:  
+- [Wikipedia Bahasa Indonesia](https://id.wikipedia.org/wiki/Aritmetika_titik_kambang)
 - [IEEE 754](https://standards.ieee.org/standard/754-2008.html)
 - [Stack Overflow](http://stackoverflow.com/questions/588004/is-javascripts-math-broken/588014)
 - [What Every Computer Scientist Should Know About Floating-Point
